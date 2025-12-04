@@ -1,0 +1,248 @@
+30-Oct-25 12:33:11 - root - INFO - **********Test_01_admin_login***************
+30-Oct-25 12:33:11 - root - INFO - **********verification of admin login page***************
+30-Oct-25 12:33:12 - root - INFO - **********Test_title_verification title matched***************
+30-Oct-25 12:33:13 - root - INFO - **********test_valid_admin_login started**************
+30-Oct-25 12:33:17 - root - INFO - **********test_invalid_admin_login started**************
+30-Oct-25 12:33:19 - root - INFO - **********test_invalid_admin_login matched**************
+30-Oct-25 12:35:45 - root - INFO - **********Test_01_admin_login***************
+30-Oct-25 12:35:45 - root - INFO - **********verification of admin login page***************
+30-Oct-25 12:35:46 - root - INFO - **********Test_title_verification title matched***************
+30-Oct-25 12:35:48 - root - INFO - **********test_valid_admin_login started**************
+30-Oct-25 12:36:07 - root - INFO - **********test_invalid_admin_login started**************
+30-Oct-25 12:36:09 - root - INFO - **********test_invalid_admin_login matched**************
+30-Oct-25 12:42:24 - root - INFO - **********Test_01_admin_login***************
+30-Oct-25 12:42:24 - root - INFO - **********verification of admin login page***************
+30-Oct-25 12:42:25 - root - INFO - **********Test_title_verification title matched***************
+30-Oct-25 12:42:27 - root - INFO - **********test_valid_admin_login started**************
+30-Oct-25 12:42:31 - root - INFO - **********dashboard text found**************
+30-Oct-25 12:42:32 - root - INFO - **********test_invalid_admin_login started**************
+30-Oct-25 12:42:34 - root - INFO - **********test_invalid_admin_login matched**************
+30-Oct-25 12:43:02 - root - INFO - **********Test_01_admin_login***************
+30-Oct-25 12:43:02 - root - INFO - **********verification of admin login page***************
+30-Oct-25 12:43:04 - root - INFO - **********Test_title_verification title matched***************
+30-Oct-25 12:43:05 - root - INFO - **********test_valid_admin_login started**************
+30-Oct-25 12:43:10 - root - INFO - **********dashboard text found**************
+30-Oct-25 12:43:12 - root - INFO - **********test_invalid_admin_login started**************
+30-Oct-25 12:43:13 - root - INFO - **********test_invalid_admin_login matched**************
+30-Oct-25 12:43:31 - root - INFO - **********Test_01_admin_login***************
+30-Oct-25 12:43:31 - root - INFO - **********verification of admin login page***************
+30-Oct-25 12:43:32 - root - INFO - **********Test_title_verification title matched***************
+30-Oct-25 12:43:34 - root - INFO - **********test_valid_admin_login started**************
+30-Oct-25 12:43:46 - root - INFO - **********test_invalid_admin_login started**************
+30-Oct-25 12:43:48 - root - INFO - **********test_invalid_admin_login matched**************
+30-Oct-25 12:44:52 - root - INFO - **********Test_01_admin_login***************
+30-Oct-25 12:44:52 - root - INFO - **********verification of admin login page***************
+30-Oct-25 12:44:53 - root - INFO - **********Test_title_verification title matched***************
+30-Oct-25 12:44:54 - root - INFO - **********test_valid_admin_login started**************
+30-Oct-25 12:44:59 - root - INFO - **********dashboard text found**************
+30-Oct-25 12:45:00 - root - INFO - **********test_invalid_admin_login started**************
+30-Oct-25 12:45:03 - root - INFO - **********test_invalid_admin_login matched**************
+30-Oct-25 12:49:50 - root - INFO - **********Test_01_admin_login***************
+30-Oct-25 12:49:50 - root - INFO - **********verification of admin login page***************
+30-Oct-25 12:49:52 - root - INFO - **********Test_title_verification title matched***************
+30-Oct-25 12:49:53 - root - INFO - **********test_valid_admin_login started**************
+30-Oct-25 12:49:57 - root - INFO - **********dashboard text found**************
+30-Oct-25 12:49:58 - root - INFO - **********test_invalid_admin_login started**************
+30-Oct-25 12:50:00 - root - INFO - **********test_invalid_admin_login matched**************
+30-Oct-25 14:40:24 - root - INFO - **********Test_01_admin_login***************
+30-Oct-25 14:40:24 - root - INFO - **********verification of admin login page***************
+30-Oct-25 14:40:25 - root - INFO - **********Test_title_verification title matched***************
+30-Oct-25 14:40:26 - root - INFO - **********test_valid_admin_login started**************
+30-Oct-25 14:40:31 - root - INFO - **********dashboard text found**************
+30-Oct-25 14:40:33 - root - INFO - **********test_invalid_admin_login started**************
+30-Oct-25 14:40:34 - root - INFO - **********test_invalid_admin_login matched**************
+30-Oct-25 14:52:04 - root - INFO - **********Test_01_admin_login***************
+30-Oct-25 14:52:04 - root - INFO - **********verification of admin login page***************
+30-Oct-25 14:52:06 - root - INFO - **********Test_title_verification title matched***************
+30-Oct-25 14:52:13 - root - INFO - **********test_valid_admin_login started**************
+30-Oct-25 14:52:17 - root - INFO - **********dashboard text found**************
+30-Oct-25 14:52:25 - root - INFO - **********test_invalid_admin_login started**************
+30-Oct-25 14:52:27 - root - INFO - **********test_invalid_admin_login matched**************
+30-Oct-25 14:53:41 - root - INFO - **********Test_01_admin_login***************
+30-Oct-25 14:53:41 - root - INFO - **********verification of admin login page***************
+30-Oct-25 14:53:43 - root - INFO - **********Test_title_verification title matched***************
+30-Oct-25 14:53:44 - root - INFO - **********test_valid_admin_login started**************
+30-Oct-25 14:53:47 - root - INFO - **********dashboard text found**************
+30-Oct-25 14:53:49 - root - INFO - **********test_invalid_admin_login started**************
+30-Oct-25 14:56:32 - root - INFO - **********Test_01_admin_login***************
+30-Oct-25 14:56:32 - root - INFO - **********verification of admin login page***************
+30-Oct-25 14:56:34 - root - INFO - **********Test_title_verification title matched***************
+30-Oct-25 14:56:35 - root - INFO - **********test_valid_admin_login started**************
+30-Oct-25 14:56:40 - root - INFO - **********dashboard text found**************
+30-Oct-25 14:56:42 - root - INFO - **********test_invalid_admin_login started**************
+30-Oct-25 14:56:44 - root - INFO - **********test_invalid_admin_login matched**************
+30-Oct-25 14:57:11 - root - INFO - **********Test_01_admin_login***************
+30-Oct-25 14:57:11 - root - INFO - **********verification of admin login page***************
+30-Oct-25 14:57:13 - root - INFO - **********Test_title_verification title matched***************
+30-Oct-25 14:57:20 - root - INFO - **********test_valid_admin_login started**************
+30-Oct-25 14:57:24 - root - INFO - **********dashboard text found**************
+30-Oct-25 14:57:32 - root - INFO - **********test_invalid_admin_login started**************
+30-Oct-25 14:57:34 - root - INFO - **********test_invalid_admin_login matched**************
+30-Oct-25 15:10:02 - root - INFO - **********Test_01_admin_login***************
+30-Oct-25 15:10:02 - root - INFO - **********verification of admin login page***************
+30-Oct-25 15:10:02 - root - INFO - **********test_invalid_admin_login started**************
+30-Oct-25 15:10:02 - root - INFO - **********test_valid_admin_login started**************
+30-Oct-25 15:10:04 - root - INFO - **********Test_title_verification title matched***************
+30-Oct-25 15:10:05 - root - INFO - **********test_invalid_admin_login matched**************
+30-Oct-25 15:10:07 - root - INFO - **********dashboard text found**************
+30-Oct-25 15:21:21 - root - INFO - **********Test_01_admin_login***************
+30-Oct-25 15:21:21 - root - INFO - **********verification of admin login page***************
+30-Oct-25 15:21:22 - root - INFO - **********Test_title_verification title matched***************
+30-Oct-25 15:21:24 - root - INFO - **********test_valid_admin_login started**************
+30-Oct-25 15:21:32 - root - INFO - **********dashboard text found**************
+30-Oct-25 15:21:33 - root - INFO - **********test_invalid_admin_login started**************
+30-Oct-25 15:21:37 - root - INFO - **********test_invalid_admin_login matched**************
+30-Oct-25 15:44:50 - root - INFO - **********Test_01_admin_login***************
+30-Oct-25 15:44:50 - root - INFO - **********verification of admin login page***************
+30-Oct-25 15:44:51 - root - INFO - **********Test_title_verification title matched***************
+30-Oct-25 15:44:53 - root - INFO - **********test_valid_admin_login started**************
+30-Oct-25 15:44:57 - root - INFO - **********dashboard text found**************
+30-Oct-25 15:44:58 - root - INFO - **********test_invalid_admin_login started**************
+30-Oct-25 15:45:03 - root - INFO - **********test_invalid_admin_login matched**************
+03-Nov-25 17:29:05 - root - INFO - ************Test_03_Add_New_Customer started *************
+03-Nov-25 17:29:11 - root - INFO - ************Login completed *************
+03-Nov-25 17:29:11 - root - INFO - ************starting add customer test *************
+03-Nov-25 17:31:18 - root - INFO - ************Test_03_Add_New_Customer started *************
+03-Nov-25 17:31:22 - root - INFO - ************Login completed *************
+03-Nov-25 17:31:22 - root - INFO - ************starting add customer test *************
+03-Nov-25 17:38:16 - root - INFO - ************Test_03_Add_New_Customer started *************
+03-Nov-25 17:38:19 - root - INFO - ************Login completed *************
+03-Nov-25 17:38:19 - root - INFO - ************starting add customer test *************
+03-Nov-25 17:42:32 - root - INFO - **********Test_01_admin_login***************
+03-Nov-25 17:42:32 - root - INFO - **********verification of admin login page***************
+03-Nov-25 17:42:33 - root - INFO - **********Test_title_verification title matched***************
+03-Nov-25 17:42:35 - root - INFO - **********test_valid_admin_login started**************
+03-Nov-25 17:42:39 - root - INFO - **********dashboard text found**************
+03-Nov-25 17:42:41 - root - INFO - **********test_invalid_admin_login started**************
+03-Nov-25 17:42:44 - root - INFO - **********test_invalid_admin_login matched**************
+03-Nov-25 17:43:21 - root - INFO - ************Test_03_Add_New_Customer started *************
+03-Nov-25 17:43:34 - root - INFO - ************Login completed *************
+03-Nov-25 17:43:34 - root - INFO - ************starting add customer test *************
+03-Nov-25 17:46:52 - root - INFO - ************Test_03_Add_New_Customer started *************
+03-Nov-25 17:46:56 - root - INFO - ************Login completed *************
+03-Nov-25 17:46:56 - root - INFO - ************starting add customer test *************
+03-Nov-25 17:55:19 - root - INFO - ************Test_03_Add_New_Customer started *************
+03-Nov-25 17:55:27 - root - INFO - ************Login completed *************
+03-Nov-25 17:55:27 - root - INFO - ************starting add customer test *************
+03-Nov-25 17:56:07 - root - INFO - ************Test_03_Add_New_Customer started *************
+03-Nov-25 17:56:15 - root - INFO - ************Login completed *************
+03-Nov-25 17:56:15 - root - INFO - ************starting add customer test *************
+03-Nov-25 18:03:17 - root - INFO - ************Test_03_Add_New_Customer started *************
+03-Nov-25 18:03:24 - root - INFO - ************Login completed *************
+03-Nov-25 18:03:24 - root - INFO - ************starting add customer test *************
+03-Nov-25 18:03:27 - root - INFO - ***********Providing customer info started *************
+03-Nov-25 18:07:57 - root - INFO - ************Test_03_Add_New_Customer started *************
+03-Nov-25 18:08:04 - root - INFO - ************Login completed *************
+03-Nov-25 18:08:04 - root - INFO - ************starting add customer test *************
+03-Nov-25 18:08:07 - root - INFO - ***********Providing customer info started *************
+04-Nov-25 14:04:12 - root - INFO - ************Test_03_Add_New_Customer started *************
+04-Nov-25 14:04:16 - root - INFO - ************Login completed *************
+04-Nov-25 14:04:16 - root - INFO - ************starting add customer test *************
+04-Nov-25 14:04:18 - root - INFO - ***********Providing customer info started *************
+04-Nov-25 14:14:10 - root - INFO - ************Test_03_Add_New_Customer started *************
+04-Nov-25 14:14:13 - root - INFO - ************Login completed *************
+04-Nov-25 14:14:13 - root - INFO - ************starting add customer test *************
+04-Nov-25 14:14:15 - root - INFO - ***********Providing customer info started *************
+04-Nov-25 14:39:08 - root - INFO - ************Test_03_Add_New_Customer started *************
+04-Nov-25 14:39:13 - root - INFO - ************Login completed *************
+04-Nov-25 14:39:13 - root - INFO - ************starting add customer test *************
+04-Nov-25 14:39:16 - root - INFO - ***********Providing customer info started *************
+04-Nov-25 14:43:22 - root - INFO - ************Test_03_Add_New_Customer started *************
+04-Nov-25 14:43:25 - root - INFO - ************Login completed *************
+04-Nov-25 14:43:25 - root - INFO - ************starting add customer test *************
+04-Nov-25 14:43:28 - root - INFO - ***********Providing customer info started *************
+04-Nov-25 14:47:11 - root - INFO - ************Test_03_Add_New_Customer started *************
+04-Nov-25 14:47:15 - root - INFO - ************Login completed *************
+04-Nov-25 14:47:15 - root - INFO - ************starting add customer test *************
+04-Nov-25 14:47:17 - root - INFO - ***********Providing customer info started *************
+04-Nov-25 14:57:55 - root - INFO - ************Test_03_Add_New_Customer started *************
+04-Nov-25 14:57:58 - root - INFO - ************Login completed *************
+04-Nov-25 14:57:58 - root - INFO - ************starting add customer test *************
+04-Nov-25 14:58:00 - root - INFO - ***********Providing customer info started *************
+04-Nov-25 15:02:20 - root - INFO - ************Test_03_Add_New_Customer started *************
+04-Nov-25 15:02:24 - root - INFO - ************Login completed *************
+04-Nov-25 15:02:24 - root - INFO - ************starting add customer test *************
+04-Nov-25 15:02:26 - root - INFO - ***********Providing customer info started *************
+04-Nov-25 15:11:09 - root - INFO - ************Test_03_Add_New_Customer started *************
+04-Nov-25 15:11:13 - root - INFO - ************Login completed *************
+04-Nov-25 15:11:13 - root - INFO - ************starting add customer test *************
+04-Nov-25 15:11:15 - root - INFO - ***********Providing customer info started *************
+04-Nov-25 15:11:20 - root - INFO - ***********Test store 2 selected *************
+04-Nov-25 15:14:34 - root - INFO - ************Test_03_Add_New_Customer started *************
+04-Nov-25 15:14:38 - root - INFO - ************Login completed *************
+04-Nov-25 15:14:38 - root - INFO - ************starting add customer test *************
+04-Nov-25 15:14:41 - root - INFO - ***********Providing customer info started *************
+04-Nov-25 15:14:45 - root - INFO - ***********Test store 2 selected *************
+04-Nov-25 15:15:56 - root - INFO - ************Test_03_Add_New_Customer started *************
+04-Nov-25 15:15:59 - root - INFO - ************Login completed *************
+04-Nov-25 15:15:59 - root - INFO - ************starting add customer test *************
+04-Nov-25 15:16:02 - root - INFO - ***********Providing customer info started *************
+04-Nov-25 15:16:05 - root - INFO - ***********Test store 2 selected *************
+04-Nov-25 15:22:25 - root - INFO - ************Test_03_Add_New_Customer started *************
+04-Nov-25 15:22:28 - root - INFO - ************Login completed *************
+04-Nov-25 15:22:28 - root - INFO - ************starting add customer test *************
+04-Nov-25 15:22:30 - root - INFO - ***********Providing customer info started *************
+04-Nov-25 17:36:30 - root - INFO - ***********Test_04_001_Search_Customer with email started *****
+04-Nov-25 17:36:34 - root - INFO - ***********Login completed *************
+04-Nov-25 17:36:34 - root - INFO - ***********navigating to customer search page *************
+04-Nov-25 17:36:40 - root - INFO - *********** starting search customer by email *************
+04-Nov-25 17:36:41 - root - INFO - ***********Test_04_002_Search_Customer with name started *************
+04-Nov-25 17:36:46 - root - INFO - ***********Login completed *************
+04-Nov-25 17:36:46 - root - INFO - ***********navigating to customer search page ********** 
+04-Nov-25 17:37:08 - root - INFO - ***********Test_04_003_Search_Customer with company name started ********
+04-Nov-25 17:37:11 - root - INFO - ***********Login completed *************
+04-Nov-25 17:37:11 - root - INFO - ***********navigating to customer search page **************
+04-Nov-25 17:44:54 - root - INFO - ***********Test_04_001_Search_Customer with email started *****
+04-Nov-25 17:44:58 - root - INFO - ***********Login completed *************
+04-Nov-25 17:44:58 - root - INFO - ***********navigating to customer search page *************
+04-Nov-25 17:45:01 - root - INFO - *********** starting search customer by email *************
+04-Nov-25 17:45:06 - root - INFO - ***********Test_04_Search_customer by email test passed **************
+04-Nov-25 17:45:07 - root - INFO - ***********Test_04_002_Search_Customer with name started *************
+04-Nov-25 17:45:10 - root - INFO - ***********Login completed *************
+04-Nov-25 17:45:10 - root - INFO - ***********navigating to customer search page ********** 
+04-Nov-25 17:45:12 - root - INFO - *********** starting search customer by name ***********
+04-Nov-25 17:45:17 - root - INFO - ***********Test_04_002_Search_customer by name test passed ********* 
+04-Nov-25 17:45:18 - root - INFO - ***********Test_04_003_Search_Customer with company name started ********
+04-Nov-25 17:45:22 - root - INFO - ***********Login completed *************
+04-Nov-25 17:45:22 - root - INFO - ***********navigating to customer search page **************
+04-Nov-25 17:45:23 - root - INFO - *********** starting search customer by company name *************
+04-Nov-25 17:46:59 - root - INFO - ***********Test_04_001_Search_Customer with email started *****
+04-Nov-25 17:47:02 - root - INFO - ***********Login completed *************
+04-Nov-25 17:47:02 - root - INFO - ***********navigating to customer search page *************
+04-Nov-25 17:47:03 - root - INFO - *********** starting search customer by email *************
+04-Nov-25 17:47:09 - root - INFO - ***********Test_04_Search_customer by email test passed **************
+04-Nov-25 17:47:11 - root - INFO - ***********Test_04_002_Search_Customer with name started *************
+04-Nov-25 17:47:14 - root - INFO - ***********Login completed *************
+04-Nov-25 17:47:14 - root - INFO - ***********navigating to customer search page ********** 
+04-Nov-25 17:47:15 - root - INFO - *********** starting search customer by name ***********
+04-Nov-25 17:47:21 - root - INFO - ***********Test_04_002_Search_customer by name test passed ********* 
+04-Nov-25 17:47:22 - root - INFO - ***********Test_04_003_Search_Customer with company name started ********
+04-Nov-25 17:47:26 - root - INFO - ***********Login completed *************
+04-Nov-25 17:47:26 - root - INFO - ***********navigating to customer search page **************
+04-Nov-25 17:47:27 - root - INFO - *********** starting search customer by company name *************
+04-Nov-25 17:47:33 - root - INFO - ***********Test_04_083_Search_customer by company name test passed ***********
+06-Nov-25 12:08:48 - root - INFO - ************Test_03_Add_New_Customer started *************
+06-Nov-25 12:08:53 - root - INFO - ************Login completed *************
+06-Nov-25 12:08:53 - root - INFO - ************starting add customer test *************
+06-Nov-25 12:09:15 - root - INFO - **********test_valid_admin_login started**************
+06-Nov-25 12:09:19 - root - INFO - **********dashboard text found**************
+06-Nov-25 12:12:42 - root - INFO - ************Test_03_Add_New_Customer started *************
+06-Nov-25 12:12:51 - root - INFO - ************Login completed *************
+06-Nov-25 12:12:51 - root - INFO - ************starting add customer test *************
+06-Nov-25 12:12:54 - root - INFO - ***********Providing customer info started *************
+06-Nov-25 12:13:00 - root - INFO - **********Test_01_admin_login***************
+06-Nov-25 12:13:00 - root - INFO - **********verification of admin login page***************
+06-Nov-25 12:13:01 - root - INFO - **********Test_title_verification title matched***************
+06-Nov-25 12:13:02 - root - INFO - **********test_valid_admin_login started**************
+06-Nov-25 12:13:08 - root - INFO - **********dashboard text found**************
+06-Nov-25 12:13:09 - root - INFO - **********test_invalid_admin_login started**************
+06-Nov-25 12:13:12 - root - INFO - **********test_invalid_admin_login matched**************
+06-Nov-25 12:13:13 - root - INFO - ***********Test_04_001_Search_Customer with email started *****
+06-Nov-25 12:13:17 - root - INFO - ***********Login completed *************
+06-Nov-25 12:13:17 - root - INFO - ***********navigating to customer search page *************
+06-Nov-25 12:13:40 - root - INFO - ***********Test_04_002_Search_Customer with name started *************
+06-Nov-25 12:13:43 - root - INFO - ***********Login completed *************
+06-Nov-25 12:13:43 - root - INFO - ***********navigating to customer search page ********** 
+06-Nov-25 12:14:05 - root - INFO - ***********Test_04_003_Search_Customer with company name started ********
+06-Nov-25 12:14:12 - root - INFO - ***********Login completed *************
+06-Nov-25 12:14:12 - root - INFO - ***********navigating to customer search page **************
